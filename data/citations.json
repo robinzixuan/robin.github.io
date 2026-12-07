@@ -1,0 +1,286 @@
+{
+  "schema": "citation.snapshot",
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-07T06:13:52.831Z",
+  "generator": {
+    "name": "CiteBeat",
+    "version": "0.5.0"
+  },
+  "source": {
+    "provider": "scholar",
+    "authorId": "https://scholar.google.com/citations?user=MzH7kAcAAAAJ&hl=en",
+    "profileUrl": "https://scholar.google.com/citations?user=https%3A%2F%2Fscholar.google.com%2Fcitations%3Fuser%3DMzH7kAcAAAAJ%26hl%3Den",
+    "fetchedAt": "2026-12-07T06:04:38.809Z"
+  },
+  "metrics": {
+    "citations": 488,
+    "hIndex": 13,
+    "i10Index": 16,
+    "paperCount": 36
+  },
+  "period": {
+    "mode": "weekly",
+    "startedAt": "2026-12-07T06:03:50.215Z",
+    "citationDelta": 0
+  },
+  "papers": [
+    {
+      "id": "MzH7kAcAAAAJ:5nxA0vEk-isC",
+      "title": "Outlier-Efficient Hopfield Layers for Large Transformer-Based Models",
+      "citations": 82,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MzH7kAcAAAAJ&citation_for_view=MzH7kAcAAAAJ%3A5nxA0vEk-isC"
+    },
+    {
+      "id": "MzH7kAcAAAAJ:0EnyYjriUFMC",
+      "title": "Chain-of-action: Faithful and multimodal question answering through large language models",
+      "citations": 74,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MzH7kAcAAAAJ&citation_for_view=MzH7kAcAAAAJ%3A0EnyYjriUFMC"
+    },
+    {
+      "id": "MzH7kAcAAAAJ:M3NEmzRMIkIC",
+      "title": "Mind the Inconspicuous: Revealing the Hidden Weakness in Aligned {LLMs}'Refusal Boundaries",
+      "citations": 56,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MzH7kAcAAAAJ&citation_for_view=MzH7kAcAAAAJ%3AM3NEmzRMIkIC"
+    },
+    {
+      "id": "MzH7kAcAAAAJ:Zph67rFs4hoC",
+      "title": "Conv-coa: Improving open-domain question answering in large language models via conversational chain-of-action",
+      "citations": 30,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MzH7kAcAAAAJ&citation_for_view=MzH7kAcAAAAJ%3AZph67rFs4hoC"
+    },
+    {
+      "id": "MzH7kAcAAAAJ:hqOjcs7Dif8C",
+      "title": "SMUTF: Schema Matching Using Generative Tags and Hybrid Features",
+      "citations": 30,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MzH7kAcAAAAJ&citation_for_view=MzH7kAcAAAAJ%3AhqOjcs7Dif8C"
+    },
+    {
+      "id": "MzH7kAcAAAAJ:qxL8FJ1GzNcC",
+      "title": "ST-MoE-BERT: A spatial-temporal mixture-of-experts framework for long-term cross-city mobility prediction",
+      "citations": 20,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MzH7kAcAAAAJ&citation_for_view=MzH7kAcAAAAJ%3AqxL8FJ1GzNcC"
+    },
+    {
+      "id": "MzH7kAcAAAAJ:9ZlFYXVOiuMC",
+      "title": "POISONCRAFT: Practical poisoning of retrieval-augmented generation for large language models",
+      "citations": 17,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MzH7kAcAAAAJ&citation_for_view=MzH7kAcAAAAJ%3A9ZlFYXVOiuMC"
+    },
+    {
+      "id": "MzH7kAcAAAAJ:dhFuZR0502QC",
+      "title": "Learning to rank chain-of-thought: An energy-based approach with outcome supervision",
+      "citations": 15,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MzH7kAcAAAAJ&citation_for_view=MzH7kAcAAAAJ%3AdhFuZR0502QC"
+    },
+    {
+      "id": "MzH7kAcAAAAJ:IWHjjKOFINEC",
+      "title": "Decoupled alignment for robust plug-and-play adaptation",
+      "citations": 14,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MzH7kAcAAAAJ&citation_for_view=MzH7kAcAAAAJ%3AIWHjjKOFINEC"
+    },
+    {
+      "id": "MzH7kAcAAAAJ:Y0pCki6q_DkC",
+      "title": "IBERT: Idiom Cloze-style reading comprehension with Attention",
+      "citations": 14,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MzH7kAcAAAAJ&citation_for_view=MzH7kAcAAAAJ%3AY0pCki6q_DkC"
+    },
+    {
+      "id": "MzH7kAcAAAAJ:JV2RwH3_ST0C",
+      "title": "Memory as a Controlled Process: Learned Adaptive Memory Management for LLM Agents",
+      "citations": 13,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MzH7kAcAAAAJ&citation_for_view=MzH7kAcAAAAJ%3AJV2RwH3_ST0C"
+    },
+    {
+      "id": "MzH7kAcAAAAJ:UebtZRa9Y70C",
+      "title": "Open-Ended Multi-Modal Relational Reasoning for Video Question Answering",
+      "citations": 13,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MzH7kAcAAAAJ&citation_for_view=MzH7kAcAAAAJ%3AUebtZRa9Y70C"
+    },
+    {
+      "id": "MzH7kAcAAAAJ:mB3voiENLucC",
+      "title": "AdvEvo-MARL: Shaping Internalized Safety through Adversarial Co-Evolution in Multi-Agent Reinforcement Learning",
+      "citations": 13,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MzH7kAcAAAAJ&citation_for_view=MzH7kAcAAAAJ%3AmB3voiENLucC"
+    },
+    {
+      "id": "MzH7kAcAAAAJ:hC7cP41nSMkC",
+      "title": "Evo-marl: Co-evolutionary multi-agent reinforcement learning for internalized safety",
+      "citations": 11,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MzH7kAcAAAAJ&citation_for_view=MzH7kAcAAAAJ%3AhC7cP41nSMkC"
+    },
+    {
+      "id": "MzH7kAcAAAAJ:R3hNpaxXUhUC",
+      "title": "FROST: Filtering Reasoning Outliers with Attention for Efficient Reasoning",
+      "citations": 10,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MzH7kAcAAAAJ&citation_for_view=MzH7kAcAAAAJ%3AR3hNpaxXUhUC"
+    },
+    {
+      "id": "MzH7kAcAAAAJ:mVmsd5A6BfQC",
+      "title": "Fast and Low-Cost Genomic Foundation Models via Outlier Removal",
+      "citations": 10,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MzH7kAcAAAAJ&citation_for_view=MzH7kAcAAAAJ%3AmVmsd5A6BfQC"
+    },
+    {
+      "id": "MzH7kAcAAAAJ:W7OEmFMy1HYC",
+      "title": "Question and answer classification with deep contextualized transformer",
+      "citations": 9,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MzH7kAcAAAAJ&citation_for_view=MzH7kAcAAAAJ%3AW7OEmFMy1HYC"
+    },
+    {
+      "id": "MzH7kAcAAAAJ:hFOr9nPyWt4C",
+      "title": "RHYTHM: Reasoning with Hierarchical Temporal Tokenization for Human Mobility",
+      "citations": 8,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MzH7kAcAAAAJ&citation_for_view=MzH7kAcAAAAJ%3AhFOr9nPyWt4C"
+    },
+    {
+      "id": "MzH7kAcAAAAJ:Tyk-4Ss8FVUC",
+      "title": "How to design sample and computationally efficient vqa models",
+      "citations": 7,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MzH7kAcAAAAJ&citation_for_view=MzH7kAcAAAAJ%3ATyk-4Ss8FVUC"
+    },
+    {
+      "id": "MzH7kAcAAAAJ:j3f4tGmQtD8C",
+      "title": "Agent Q-Mix: Selecting the Right Action for LLM Multi-Agent Systems through Reinforcement Learning",
+      "citations": 7,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MzH7kAcAAAAJ&citation_for_view=MzH7kAcAAAAJ%3Aj3f4tGmQtD8C"
+    },
+    {
+      "id": "MzH7kAcAAAAJ:QIV2ME_5wuYC",
+      "title": "GenoArmory: A Unified Evaluation Framework for Adversarial Attacks on Genomic Foundation Models",
+      "citations": 6,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MzH7kAcAAAAJ&citation_for_view=MzH7kAcAAAAJ%3AQIV2ME_5wuYC"
+    },
+    {
+      "id": "MzH7kAcAAAAJ:Se3iqnhoufwC",
+      "title": "MBGDT: Robust Mini-Batch Gradient Descent",
+      "citations": 6,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MzH7kAcAAAAJ&citation_for_view=MzH7kAcAAAAJ%3ASe3iqnhoufwC"
+    },
+    {
+      "id": "MzH7kAcAAAAJ:WF5omc3nYNoC",
+      "title": "Sciannotate: A tool for integrating weak labeling sources for sequence labeling",
+      "citations": 4,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MzH7kAcAAAAJ&citation_for_view=MzH7kAcAAAAJ%3AWF5omc3nYNoC"
+    },
+    {
+      "id": "MzH7kAcAAAAJ:4DMP91E08xMC",
+      "title": "SPARQ: Outlier-free SpeechLM with Fast Adaptation and Robust Quantization",
+      "citations": 3,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MzH7kAcAAAAJ&citation_for_view=MzH7kAcAAAAJ%3A4DMP91E08xMC"
+    },
+    {
+      "id": "MzH7kAcAAAAJ:4JMBOYKVnBMC",
+      "title": "Contrastive Reasoning Alignment: Reinforcement Learning from Hidden Representations",
+      "citations": 3,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MzH7kAcAAAAJ&citation_for_view=MzH7kAcAAAAJ%3A4JMBOYKVnBMC"
+    },
+    {
+      "id": "MzH7kAcAAAAJ:GnPB-g6toBAC",
+      "title": "Learn What's Left, Not What's Mastered: Saturation Aware Advantage Reweighting for Multi-Reward Policy Optimization",
+      "citations": 3,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MzH7kAcAAAAJ&citation_for_view=MzH7kAcAAAAJ%3AGnPB-g6toBAC"
+    },
+    {
+      "id": "MzH7kAcAAAAJ:NaGl4SEjCO4C",
+      "title": "Attention Sinks and Outliers in Attention Residuals",
+      "citations": 3,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MzH7kAcAAAAJ&citation_for_view=MzH7kAcAAAAJ%3ANaGl4SEjCO4C"
+    },
+    {
+      "id": "MzH7kAcAAAAJ:BqipwSGYUEgC",
+      "title": "Compute Allocation in Evolutionary Search: From Depth-Breadth to Multi-Armed Bandits",
+      "citations": 2,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MzH7kAcAAAAJ&citation_for_view=MzH7kAcAAAAJ%3ABqipwSGYUEgC"
+    },
+    {
+      "id": "MzH7kAcAAAAJ:LkGwnXOMwfcC",
+      "title": "IGN: Implicit Generative Networks",
+      "citations": 2,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MzH7kAcAAAAJ&citation_for_view=MzH7kAcAAAAJ%3ALkGwnXOMwfcC"
+    },
+    {
+      "id": "MzH7kAcAAAAJ:qUcmZB5y_30C",
+      "title": "Fairreason: Balancing reasoning and social bias in mllms",
+      "citations": 2,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MzH7kAcAAAAJ&citation_for_view=MzH7kAcAAAAJ%3AqUcmZB5y_30C"
+    },
+    {
+      "id": "MzH7kAcAAAAJ:RHpTSmoSYBkC",
+      "title": "TIDES: Test-time Inference Drift Exploitation via Scaling",
+      "citations": 1,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MzH7kAcAAAAJ&citation_for_view=MzH7kAcAAAAJ%3ARHpTSmoSYBkC"
+    },
+    {
+      "id": "MzH7kAcAAAAJ:2P1L_qKh6hAC",
+      "title": "Behavioral Hijacking of World Models",
+      "citations": 0,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MzH7kAcAAAAJ&citation_for_view=MzH7kAcAAAAJ%3A2P1L_qKh6hAC"
+    },
+    {
+      "id": "MzH7kAcAAAAJ:70eg2SAEIzsC",
+      "title": "EMBER: Predicting TCR--pMHC Binding Without a Docked Complex",
+      "citations": 0,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MzH7kAcAAAAJ&citation_for_view=MzH7kAcAAAAJ%3A70eg2SAEIzsC"
+    },
+    {
+      "id": "MzH7kAcAAAAJ:TQgYirikUcIC",
+      "title": "The First Workshop on Efficient Spatial Reasoning (ES-Reasoning@ ICLR 2026)",
+      "citations": 0,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MzH7kAcAAAAJ&citation_for_view=MzH7kAcAAAAJ%3ATQgYirikUcIC"
+    },
+    {
+      "id": "MzH7kAcAAAAJ:_Qo2XoVZTnwC",
+      "title": "SWGA: A Distributed Hyperparameter Search Method for Time Series Prediction Models",
+      "citations": 0,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MzH7kAcAAAAJ&citation_for_view=MzH7kAcAAAAJ%3A_Qo2XoVZTnwC"
+    },
+    {
+      "id": "MzH7kAcAAAAJ:vV6vV6tmYwMC",
+      "title": "Demystifying Thinking With Images",
+      "citations": 0,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MzH7kAcAAAAJ&citation_for_view=MzH7kAcAAAAJ%3AvV6vV6tmYwMC"
+    }
+  ],
+  "trend": [
+    {
+      "at": "2026-12-07T06:03:50.215Z",
+      "citations": 488
+    }
+  ]
+}

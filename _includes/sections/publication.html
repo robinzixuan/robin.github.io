@@ -16,6 +16,19 @@
     font-weight: 600;
     line-height: 1;
   }
+
+  .citation-count {
+    display: inline-block;
+    margin-left: 8px;
+    padding: 3px 8px;
+    border-radius: 4px;
+    background: #0b3bbf;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 600;
+    vertical-align: middle;
+    white-space: nowrap;
+  }
 </style>
 
 <div class="container" id="i18_publication">
@@ -50,7 +63,7 @@
 
             <td style="padding:20px;width:75%;vertical-align:middle">
               <a href="https://arxiv.org/abs/2505.14999">
-                <papertitle>Learning to Rank Chain-of-Thought: Using a Small Model</papertitle>
+                <papertitle data-citebeat-title="Learning to rank chain-of-thought: An energy-based approach with outcome supervision">Learning to Rank Chain-of-Thought: Using a Small Model</papertitle>
               </a>
               <br>
               Eric Hanchen Jiang, <strong>Haozheng Luo</strong>, Shengyuan Pang, Xiaomin Li, Zhenting Qi, Hengli Li, Cheng-Fu Yang, Zongyu Lin, Xinfeng Li, Hao Xu, Kai-Wei Chang, Ying Nian Wu
@@ -665,7 +678,7 @@ This paper introduces Energy Outcome Reward Model (EORM), a lightweight 55M-para
 
             <td style="padding:20px;width:75%;vertical-align:middle">
               <a href="https://openreview.net/forum?id=kLiDMGJKx1">
-                <papertitle>Outlier Efficient Modern Hopfield Model for Large Transformer-Based Models</papertitle>
+                <papertitle data-citebeat-title="Outlier-Efficient Hopfield Layers for Large Transformer-Based Models">Outlier Efficient Modern Hopfield Model for Large Transformer-Based Models</papertitle>
               </a>
               <br>
               Jerry Yao-Chieh Hu*, Pei-Hsuan Chang*, <strong>Haozheng Luo*</strong>, Hong-Yu Chen, Weijian Li, Wei-Po Wang, Han Liu
@@ -707,7 +720,7 @@ This paper introduces Energy Outcome Reward Model (EORM), a lightweight 55M-para
 
             <td style="padding:20px;width:75%;vertical-align:middle">
               <a href="https://openreview.net/forum?id=kZBM2UYiQh">
-                <papertitle>Fast Adaptation and Robust Quantization of Multi-Modal Foundation Models from Associative Memory - A Case Study in SpeechLM Authors</papertitle>
+                <papertitle data-citebeat-title="SPARQ: Outlier-free SpeechLM with Fast Adaptation and Robust Quantization">Fast Adaptation and Robust Quantization of Multi-Modal Foundation Models from Associative Memory - A Case Study in SpeechLM Authors</papertitle>
               </a>
               <br>
               Shang Wu*, Yen-Ju Lu*, <strong>Haozheng Luo*</strong>, Jerry Yao-Chieh Hu, Jiayi Wang, Najim Dehak, Jesus Villalba, Han Liu
@@ -821,7 +834,7 @@ This paper introduces Energy Outcome Reward Model (EORM), a lightweight 55M-para
 
             <td style="padding:20px;width:75%;vertical-align:middle">
               <a href="https://link.springer.com/chapter/10.1007/978-3-030-73103-8_32">
-                <papertitle>Question Classification with Deep Contextualized Transformer</papertitle>
+                <papertitle data-citebeat-title="Question and answer classification with deep contextualized transformer">Question Classification with Deep Contextualized Transformer</papertitle>
               </a>
               <br>
               <strong>Haozheng Luo</strong>, Ningwei Liu, Charles Feng
@@ -840,5 +853,46 @@ This paper introduces Energy Outcome Reward Model (EORM), a lightweight 55M-para
 
 
         </tbody></table>
+<script>
+  (async function () {
+    const normalizeTitle = (title) => title
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, ' ')
+      .trim();
+
+    try {
+      const response = await fetch('{{ "/data/citations.json" | relative_url }}', { cache: 'no-store' });
+      if (!response.ok) {
+        throw new Error(`Citation data request failed: ${response.status}`);
+      }
+
+      const snapshot = await response.json();
+      if (!Array.isArray(snapshot.papers)) {
+        throw new Error('Citation data does not contain a papers list');
+      }
+
+      const citationCounts = new Map(
+        snapshot.papers
+          .filter((paper) => typeof paper.title === 'string' && Number.isFinite(paper.citations))
+          .map((paper) => [normalizeTitle(paper.title), paper.citations])
+      );
+
+      document.querySelectorAll('#i18_publication papertitle').forEach((title) => {
+        const citationTitle = title.dataset.citebeatTitle || title.textContent;
+        const citations = citationCounts.get(normalizeTitle(citationTitle));
+        if (citations === undefined) return;
+
+        const label = document.createElement('span');
+        label.className = 'citation-count';
+        label.textContent = `${citations} citations`;
+        label.setAttribute('aria-label', `${citations} citations`);
+        const titleLink = title.closest('a') || title;
+        titleLink.insertAdjacentElement('afterend', label);
+      });
+    } catch (error) {
+      console.error('Unable to load publication citation counts.', error);
+    }
+  })();
+</script>
 </body>
 </div>
