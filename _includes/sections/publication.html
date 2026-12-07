@@ -29,6 +29,32 @@
     vertical-align: middle;
     white-space: nowrap;
   }
+
+  @media (max-width: 767px) {
+    #i18_publication table,
+    #i18_publication tbody,
+    #i18_publication tr,
+    #i18_publication td {
+      display: block;
+      width: 100%;
+    }
+
+    #i18_publication td {
+      box-sizing: border-box;
+      padding: 12px 16px !important;
+    }
+
+    #i18_publication td:first-child {
+      padding-bottom: 0 !important;
+    }
+
+    #i18_publication td:first-child img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+      margin: 0 auto;
+    }
+  }
 </style>
 
 <div class="container" id="i18_publication">
